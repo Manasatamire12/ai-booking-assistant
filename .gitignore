@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual env
+venv/
+venv311/
+
+# Environment & secrets
+.env
+.streamlit/secrets.toml
+
+# Databases & vector store
+*.db
+data/
+chromadb/
+chroma_db/
